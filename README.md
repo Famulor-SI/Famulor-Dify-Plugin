@@ -6,6 +6,10 @@
 **Source repository:** https://github.com/Famulor-SI/famulor-dify-plugin
 **Contact:** sales@famulor.io
 
+## Check the connection without placing a call
+
+[Set up the plugin](#setup), add **List Assistants** to a Dify workflow, and run it once. Seeing assistant names and IDs confirms the connection. You don't need to add **Start Outbound Call** or **Start Campaign** for this check.
+
 ## Description
 
 [Famulor](https://www.famulor.io) is an AI voice agent platform. Its assistants answer and place phone calls,
